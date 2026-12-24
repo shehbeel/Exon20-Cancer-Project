@@ -1,0 +1,299 @@
+Species,pathway,Pathway_label,Module,GMT_size,GMT_source
+Human,Senescence,Senescence,Immune,866,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Senescence: Induced ,Senescence: Induced,Immune,370,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Senescence: Inhibited ,Senescence: Inhibited,Immune,496,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Extracellular Matrix,Extracellular Matrix,Immune,300,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Innate / Adaptive / mtDNA/dsRNA Immune,Innate / Adaptive / mtDNA/dsRNA Immune,Immune,170,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Innate Immune,Innate Immune,Immune,86,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Innate Immune: Canonical,Innate Immune: Canonical,Immune,32,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Innate Immune: Non-Canonical,Innate Immune: Non-Canonical,Immune,25,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Innate Immune: Inflammation,Innate Immune: Inflammation,Immune,22,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Innate Immune: Antigen Presentation,Innate Immune: Antigen Presentation,Immune,9,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Adaptive Immune,Adaptive Immune,Immune,68,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Adaptive Immune: Antigen Presentation,Adaptive Immune: Antigen Presentation,Immune,14,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Adaptive Immune: Cytokines,Adaptive Immune: Cytokines,Immune,12,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Adaptive Immune: Interleukins,Adaptive Immune: Interleukins,Immune,9,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Adaptive Immune: Surface Marker/Receptor Signaling,Adaptive Immune: Surface Marker/Receptor Signaling,Immune,32,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mtDNA/dsRNA Innate Immune,mtDNA/dsRNA Innate Immune,Immune,47,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mtDNA/dsRNA Innate Immune: mtdsRNA/mtDNA,mtDNA/dsRNA Innate Immune: mtdsRNA/mtDNA,Immune,39,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mtDNA/dsRNA Innate Immune: mtdsRNA,mtDNA/dsRNA Innate Immune: mtdsRNA,Immune,28,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mtDNA/dsRNA Innate Immune: mtDNA,mtDNA/dsRNA Innate Immune: mtDNA,Immune,22,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mtDNA/dsRNA Innate Immune: Release mtDNA/dsRNA,mtDNA/dsRNA Innate Immune: Release mtDNA/dsRNA,Immune,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mtDNA/dsRNA Innate Immune: cGAS-STING,mtDNA/dsRNA Innate Immune: cGAS-STING,Immune,2,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mtDNA/dsRNA Innate Immune: NFKB-Signaling,mtDNA/dsRNA Innate Immune: NFKB-Signaling,Immune,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mtDNA/dsRNA Innate Immune: ZBP1,mtDNA/dsRNA Innate Immune: ZBP1,Immune,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mtDNA/dsRNA Innate Immune: ZBP1: Activator,mtDNA/dsRNA Innate Immune: ZBP1: Activator,Immune,2,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mtDNA/dsRNA Innate Immune: ZBP1: Repressor,mtDNA/dsRNA Innate Immune: ZBP1: Repressor,Immune,3,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mtDNA/dsRNA Innate Immune: Inflammasome,mtDNA/dsRNA Innate Immune: Inflammasome,Immune,8,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mtDNA/dsRNA Innate Immune: Toll Like Receptors,mtDNA/dsRNA Innate Immune: Toll Like Receptors,Immune,4,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mtDNA/dsRNA Innate Immune: MAVS singlesome,mtDNA/dsRNA Innate Immune: MAVS singlesome,Immune,14,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,ISR / UPR MT/ER,ISR / UPR MT/ER,Stress_Response,115,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,ISR,ISR,Stress_Response,77,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,ISR: Sensor/Initiator,ISR: Sensor/Initiator,Stress_Response,12,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,ISR: Regulator,ISR: Regulator,Stress_Response,8,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,ISR: Regulator: ISR Activator,ISR: Regulator: ISR Activator,Stress_Response,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,ISR: Regulator: ISR Inhibitor,ISR: Regulator: ISR Inhibitor,Stress_Response,3,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,ISR: Target-Gene,ISR: Target-Gene,Stress_Response,57,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,ISR: Target-Gene: AA-Uptake/Biosynthesis,ISR: Target-Gene: AA-Uptake/Biosynthesis,Stress_Response,3,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,ISR: Target-Gene: Autophagy,ISR: Target-Gene: Autophagy,Stress_Response,7,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,ISR: Target-Gene: Anti-oxidant,ISR: Target-Gene: Anti-oxidant,Stress_Response,14,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,ISR: Target-Gene: Death Factors ,ISR: Target-Gene: Death Factors,Stress_Response,9,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,ISR: Target-Gene: Survivial Factors ,ISR: Target-Gene: Survival Factors,Stress_Response,7,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,ISR: Target-Gene: Cytokine/Chemokine,ISR: Target-Gene: Cytokine/Chemokine,Stress_Response,17,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,UPR MT/ER,UPR MT/ER,Stress_Response,40,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,UPR MT/ER: Sensor/Initiator,UPR MT/ER: Sensor/Initiator,Stress_Response,8,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,UPR MT/ER: Sensor/Initiator: UPR MT,UPR MT/ER: Sensor/Initiator: UPR MT,Stress_Response,3,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,UPR MT/ER: Sensor/Initiator: UPR ER,UPR MT/ER: Sensor/Initiator: UPR ER,Stress_Response,6,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,UPR MT/ER: Target-Gene,UPR MT/ER: Target-Gene,Stress_Response,31,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,UPR MT/ER: Target-Gene: UPR MT,UPR MT/ER: Target-Gene: UPR MT,Stress_Response,11,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,UPR MT/ER: Target-Gene: UPR ER,UPR MT/ER: Target-Gene: UPR ER,Stress_Response,20,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,PANoptosis,PANoptosis,PANoptosis,37,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,PANoptosis: Necroptosis,PANoptosis: Necroptosis,PANoptosis,12,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,PANoptosis: Necroptosis: NLRP3-I,PANoptosis: Necroptosis: NLRP3-I,PANoptosis,7,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,PANoptosis: Necroptosis: Inflammasome,PANoptosis: Necroptosis: Inflammasome,PANoptosis,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,PANoptosis: Apoptosis,PANoptosis: Apoptosis,PANoptosis,18,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,PANoptosis: Apoptosis: Extrinsic,PANoptosis: Apoptosis: Extrinsic,PANoptosis,11,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,PANoptosis: Apoptosis: Intrinsic,PANoptosis: Apoptosis: Intrinsic,PANoptosis,7,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,PANoptosis: Apoptosis: Intrinsic/Extrinsic,PANoptosis: Apoptosis: Intrinsic/Extrinsic,PANoptosis,2,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,PANoptosis: Pyroptosis,PANoptosis: Pyroptosis,PANoptosis,7,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,PANoptosis: Pyroptosis: Intrinsic,PANoptosis: Pyroptosis: Intrinsic,PANoptosis,4,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,PANoptosis: Apoptosis/Pyroptosis: Extrinsic,PANoptosis: Apoptosis/Pyroptosis: Extrinsic,PANoptosis,3,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,PANoptosis: PANoptosis Regulators,PANoptosis: PANoptosis Regulators,PANoptosis,10,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,PANoptosis: PANoptosis Regulators: Death Factors,PANoptosis: PANoptosis Regulators: Death Factors,PANoptosis,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,PANoptosis: PANoptosis Regulators: Survivial,PANoptosis: PANoptosis Regulators: Survival,PANoptosis,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS,OXPHOS,OXPHOS,378,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS:OXPHOS+TCA,OXPHOS:OXPHOS+TCA,OXPHOS,398,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS: Complex I-IV,OXPHOS: Complex I-IV,OXPHOS,176,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS: Complex I,OXPHOS: Complex I,OXPHOS,63,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS: Complex II,OXPHOS: Complex II,OXPHOS,10,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS: Complex III,OXPHOS: Complex III,OXPHOS,17,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS: Complex IV,OXPHOS: Complex IV,OXPHOS,40,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS: Complex V,OXPHOS: Complex V,OXPHOS,47,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS: mtDNA Complexes,OXPHOS: mtDNA Complexes,OXPHOS,12,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS: MT-DNA tRNA,OXPHOS: MT-DNA tRNA,OXPHOS,16,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS: MT-Ribosome,OXPHOS: MT-Ribosome,OXPHOS,102,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS: MT-Ribosome Subunits,OXPHOS: MT-Ribosome Subunits,OXPHOS,78,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS: MT-Ribosome Subunits: Small,OXPHOS: MT-Ribosome Subunits: Small,OXPHOS,29,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS: MT-Ribosome Subunits: Large,OXPHOS: MT-Ribosome Subunits: Large,OXPHOS,49,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS: MT-Ribosome: Biogenesis/Assembly,OXPHOS: MT-Ribosome: Biogenesis/Assembly,OXPHOS,24,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS: MT-Biogenesis ,OXPHOS: MT-Biogenesis,OXPHOS,39,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS: MT-Biogenesis: mtDNA replication,OXPHOS: MT-Biogenesis: mtDNA replication,OXPHOS,7,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS: MT-Biogenesis: mtDNA transcription,OXPHOS: MT-Biogenesis: mtDNA transcription,OXPHOS,15,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,OXPHOS: MT-Biogenesis: nDNA transcription,OXPHOS: MT-Biogenesis: nDNA transcription,OXPHOS,35,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism,Metabolism,Metabolism,168,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism: Non-oxidative Metabolosm,Metabolism: Non-oxidative Metabolosm,Metabolism,168,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism: Oxidative Metabolosm,Metabolism: Oxidative Metabolosm,Metabolism,188,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism: Glycolysis,Metabolism: Glycolysis,Metabolism,25,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism: TCA Cycle,Metabolism: TCA Cycle,Metabolism,24,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism: Fatty Acid Synthesis,Metabolism: Fatty Acid Synthesis,Metabolism,8,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism: Fatty Acid Oxidation,Metabolism: Fatty Acid Oxidation,Metabolism,16,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism: Coq Synthesis,Metabolism: CoQ Synthesis,Metabolism,15,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism: ATP/NAD+ Carriers,Metabolism: ATP/NAD+ Carriers,Metabolism,10,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism: Additional Carriers,Metabolism: Additional Carriers,Metabolism,14,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism: Urea Cycle,Metabolism: Urea Cycle,Metabolism,6,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism: Gluconeogenesis,Metabolism: Gluconeogenesis,Metabolism,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism: NADPH Synthesis-pentose Phosphate Cycle,Metabolism: NADPH Synthesis-pentose Phosphate Cycle,Metabolism,8,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism: Nucleotide Synthesis,Metabolism: Nucleotide Synthesis,Metabolism,25,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism: Nucleotide Synthesis: Mitochondrial,Metabolism: Nucleotide Synthesis: Mitochondrial,Metabolism,8,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism: Nucleotide Synthesis: Nuclear,Metabolism: Nucleotide Synthesis: Nuclear,Metabolism,17,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism: Folate Single Carbon Metabolism,Metabolism: Folate Single Carbon Metabolism,Metabolism,13,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Metabolism: Peroxisome,Metabolism: Peroxisome,Metabolism,24,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Antioxidant Defenses,Antioxidant Defenses,Stress_Response,76,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Antioxidant Defenses: Glutathione Metabolism,Antioxidant Defenses: Glutathione Metabolism,Stress_Response,32,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Antioxidant Defenses: Transcription Factors,Antioxidant Defenses: Transcription Factors,Stress_Response,10,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Cytosolic Protein Import,Cytosolic Protein Import,Protein,35,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Cytosolic Protein Import: Tomm,Cytosolic Protein Import: Tomm,Protein,11,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Cytosolic Protein Import: Timm,Cytosolic Protein Import: Timm,Protein,15,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Cytosolic Protein Import: Pre-sequence Cleavage,Cytosolic Protein Import: Pre-sequence Cleavage,Protein,8,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Cytosolic Protein Import: Thioprotein Import,Cytosolic Protein Import: Thioprotein Import,Protein,3,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Global Translation,Global Translation,Protein,179,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Cyto-Ribosome: ,Cyto-Ribosome,Protein,106,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Cyto-Ribosome: Subunits,Cyto-Ribosome: Subunits,Protein,77,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Cyto-Ribosome: Subunits: 40S,Cyto-Ribosome: Subunits: 40S,Protein,31,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Cyto-Ribosome: Subunits: 60S,Cyto-Ribosome: Subunits: 60S,Protein,46,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Cyto-Ribosome: Biogenesis,Cyto-Ribosome: Biogenesis,Protein,33,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Cyto-Ribosome: Biogenesis: 40S,Cyto-Ribosome: Biogenesis: 40S,Protein,35,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Cyto-Ribosome: Biogenesis: 60S,Cyto-Ribosome: Biogenesis: 60S,Protein,27,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,HIF/mTOR/Glycolysis,HIF/mTOR/Glycolysis,Stress_Response,160,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,HIF,HIF,Stress_Response,103,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,HIF: HIF/glycolysis,HIF: HIF/glycolysis,Stress_Response,104,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,HIF: HIF Family,HIF: HIF Family,Stress_Response,4,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,HIF: HIF Regulators,HIF: HIF Regulators,Stress_Response,9,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,HIF: HIF1a Regulation Of  Mitochondrial,HIF: HIF1a Regulation of Mitochondrial,Stress_Response,6,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,HIF: Selected HIF Target,HIF: Selected HIF Target,Stress_Response,86,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mTOR,mTOR,Stress_Response,34,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mTOR: mTOR Structural,mTOR: mTOR Structural,Stress_Response,23,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mTOR: mTOR Structural: mTORC1,mTOR: mTOR Structural: mTORC1,Stress_Response,19,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mTOR: mTOR Structural: mTORC2,mTOR: mTOR Structural: mTORC2,Stress_Response,4,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mTOR: mTOR Activator,mTOR: mTOR Activator,Stress_Response,11,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mTOR: mTOR Activator: Ampk,mTOR: mTOR Activator: Ampk,Stress_Response,3,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mTOR: mTOR Activator: Gsk3b,mTOR: mTOR Activator: Gsk3b,Stress_Response,4,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mTOR: mTOR Activator: Redd1,mTOR: mTOR Activator: Redd1,Stress_Response,1,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,mTOR: mTOR Activator: Akt,mTOR: mTOR Activator: Akt,Stress_Response,3,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Mitophagy,Mitophagy,Stress_Response,37,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Mitophagy: Mitochondrial Contact Sites,Mitophagy: Mitochondrial Contact Sites,Stress_Response,11,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Mitophagy: Mitochondrial Fusion-fission,Mitophagy: Mitochondrial Fusion-fission,Stress_Response,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,RAAS,RAAS,RAAS,80,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,RAAS: Agt Regulator Axis,RAAS: Agt Regulator Axis,RAAS,17,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,RAAS: Agt Regulator Axis: Agt Regulator Axis,RAAS: Agt Regulator Axis: Agt Regulator Axis,RAAS,12,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,RAAS: Agt Regulator Axis: NADPH Oxidase,RAAS: Agt Regulator Axis: NADPH Oxidase,RAAS,5,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,RAAS: Tissue Damage ,RAAS: Tissue Damage,RAAS,35,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,RAAS: Tissue Damage: Panapoptosis ,RAAS: Tissue Damage: PANoptosis,RAAS,35,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,RAAS: Tissue Damage: Complement Activation / Fibrin Deposition ,RAAS: Tissue Damage: Complement Activation / Fibrin Deposition,RAAS,17,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,RAAS: Tissue Damage: Syndecans ,RAAS: Tissue Damage: Syndecans,RAAS,4,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,RAAS: Vascular Inflammation ,RAAS: Vascular Inflammation,RAAS,28,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,RAAS: Vascular Inflammation: Hyaluronan Accumulation,RAAS: Vascular Inflammation: Hyaluronan Accumulation,RAAS,6,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,RAAS: Vascular Inflammation: Bradykinin Production  ,RAAS: Vascular Inflammation: Bradykinin Production,RAAS,22,24_11.27_MT-SpaceBio_Pathways_Hm_Recent.gmt
+Human,Signaling pathways: Iron/Heme related Pathways: Ferroptosis,Ferroptosis,Iron,9,PD2_Hm.gmt
+Human,Signaling pathways: Iron/Heme related Pathways: Heme Metabolic process,Heme Metabolic process,Iron,32,PD2_Hm.gmt
+Human,Signaling pathways: Iron/Heme related Pathways: Intracellular Iron Homeostasis,Intracellular Iron Homeostasis,Iron,72,PD2_Hm.gmt
+Human,Signaling pathways: Iron/Heme related Pathways: Transferrin Receptor Complex ,Transferrin Receptor Complex,Iron,7,PD2_Hm.gmt
+Mouse,Senescence,Senescence,Immune,866,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Senescence: Induced ,Senescence: Induced,Immune,370,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Senescence: Inhibited ,Senescence: Inhibited,Immune,496,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Extracellular Matrix,Extracellular Matrix,Immune,300,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Innate/Adaptive/mtDNA/dsRNA Immune,Innate / Adaptive / mtDNA/dsRNA Immune,Immune,170,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Innate Immune,Innate Immune,Immune,87,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Innate Immune: Canonical,Innate Immune: Canonical,Immune,31,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Innate Immune: Non-Canonical,Innate Immune: Non-Canonical,Immune,25,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Innate Immune: Inflammation,Innate Immune: Inflammation,Immune,22,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Innate Immune: Antigen Presentation,Innate Immune: Antigen Presentation,Immune,9,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Adaptive Immune,Adaptive Immune,Immune,68,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Adaptive Immune: Antigen Presentation,Adaptive Immune: Antigen Presentation,Immune,14,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Adaptive Immune: Cytokines,Adaptive Immune: Cytokines,Immune,12,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Adaptive Immune: Interleukins,Adaptive Immune: Interleukins,Immune,10,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Adaptive Immune: Surface Marker/Receptor Signaling,Adaptive Immune: Surface Marker/Receptor Signaling,Immune,32,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mtDNA/dsRNA Innate Immune,mtDNA/dsRNA Innate Immune,Immune,47,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mtDNA/dsRNA Innate Immune: mtdsRNA/mtDNA,mtDNA/dsRNA Innate Immune: mtdsRNA/mtDNA,Immune,39,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mtDNA/dsRNA Innate Immune: mtdsRNA,mtDNA/dsRNA Innate Immune: mtdsRNA,Immune,28,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mtDNA/dsRNA Innate Immune: mtDNA,mtDNA/dsRNA Innate Immune: mtDNA,Immune,22,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mtDNA/dsRNA Innate Immune: Release mtDNA/dsRNA,mtDNA/dsRNA Innate Immune: Release mtDNA/dsRNA,Immune,5,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mtDNA/dsRNA Innate Immune: cGAS-STING,mtDNA/dsRNA Innate Immune: cGAS-STING,Immune,2,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mtDNA/dsRNA Innate Immune: NFKB-Signaling,mtDNA/dsRNA Innate Immune: NFKB-Signaling,Immune,5,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mtDNA/dsRNA Innate Immune: ZBP1,mtDNA/dsRNA Innate Immune: ZBP1,Immune,5,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mtDNA/dsRNA Innate Immune: ZBP1: Activator,mtDNA/dsRNA Innate Immune: ZBP1: Activator,Immune,2,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mtDNA/dsRNA Innate Immune: ZBP1: Repressor,mtDNA/dsRNA Innate Immune: ZBP1: Repressor,Immune,3,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mtDNA/dsRNA Innate Immune: Inflammasome,mtDNA/dsRNA Innate Immune: Inflammasome,Immune,8,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mtDNA/dsRNA Innate Immune: Toll Like Receptors,mtDNA/dsRNA Innate Immune: Toll Like Receptors,Immune,4,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mtDNA/dsRNA Innate Immune: MAVS singlesome,mtDNA/dsRNA Innate Immune: MAVS singlesome,Immune,14,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,ISR / UPR MT/ER,ISR / UPR MT/ER,Stress_Response,115,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,ISR,ISR,Stress_Response,77,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,ISR: Sensor/Initiator,ISR: Sensor/Initiator,Stress_Response,12,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,ISR: Regulator,ISR: Regulator,Stress_Response,8,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,ISR: Regulator: ISR Activator,ISR: Regulator: ISR Activator,Stress_Response,5,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,ISR: Regulator: ISR Inhibitor,ISR: Regulator: ISR Inhibitor,Stress_Response,3,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,ISR: Target-Gene,ISR: Target-Gene,Stress_Response,57,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,ISR: Target-Gene: AA-Uptake/Biosynthesis,ISR: Target-Gene: AA-Uptake/Biosynthesis,Stress_Response,3,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,ISR: Target-Gene: Autophagy,ISR: Target-Gene: Autophagy,Stress_Response,7,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,ISR: Target-Gene: Anti-oxidant,ISR: Target-Gene: Anti-oxidant,Stress_Response,14,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,ISR: Target-Gene: Death Factors ,ISR: Target-Gene: Death Factors,Stress_Response,9,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,ISR: Target-Gene: Survival Factors ,ISR: Target-Gene: Survival Factors,Stress_Response,7,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,ISR: Target-Gene: Cytokine/Chemokine,ISR: Target-Gene: Cytokine/Chemokine,Stress_Response,17,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,UPR MT/ER,UPR MT/ER,Stress_Response,40,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,UPR MT/ER: Sensor/Initiator,UPR MT/ER: Sensor/Initiator,Stress_Response,9,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,UPR MT/ER: Sensor/Initiator: UPR MT,UPR MT/ER: Sensor/Initiator: UPR MT,Stress_Response,3,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,UPR MT/ER: Sensor/Initiator: UPR ER,UPR MT/ER: Sensor/Initiator: UPR ER,Stress_Response,6,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,UPR MT/ER: Target-Gene,UPR MT/ER: Target-Gene,Stress_Response,31,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,UPR MT/ER: Target-Gene: UPR MT,UPR MT/ER: Target-Gene: UPR MT,Stress_Response,11,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,UPR MT/ER: Target-Gene: UPR ER,UPR MT/ER: Target-Gene: UPR ER,Stress_Response,20,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,PANoptosis,PANoptosis,PANoptosis,42,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,PANoptosis: Necroptosis,PANoptosis: Necroptosis,PANoptosis,12,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,PANoptosis: Necroptosis: NLRP3-I,PANoptosis: Necroptosis: NLRP3-I,PANoptosis,7,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,PANoptosis: Necroptosis: Inflammasome,PANoptosis: Necroptosis: Inflammasome,PANoptosis,5,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,PANoptosis: Apoptosis,PANoptosis: Apoptosis,PANoptosis,18,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,PANoptosis: Apoptosis: Extrinsic,PANoptosis: Apoptosis: Extrinsic,PANoptosis,11,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,PANoptosis: Apoptosis: Intrinsic,PANoptosis: Apoptosis: Intrinsic,PANoptosis,7,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,PANoptosis: Apoptosis: Intrinsic/Extrinsic,PANoptosis: Apoptosis: Intrinsic/Extrinsic,PANoptosis,2,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,PANoptosis: Pyroptosis,PANoptosis: Pyroptosis,PANoptosis,7,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,PANoptosis: Pyroptosis: Intrinsic,PANoptosis: Pyroptosis: Intrinsic,PANoptosis,4,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,PANoptosis: Apoptosis/Pyroptosis: Extrinsic,PANoptosis: Apoptosis/Pyroptosis: Extrinsic,PANoptosis,3,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,PANoptosis: PANoptosis Regulators,PANoptosis: PANoptosis Regulators,PANoptosis,10,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,PANoptosis: PANoptosis Regulators: Death Factors,PANoptosis: PANoptosis Regulators: Death Factors,PANoptosis,5,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,PANoptosis: PANoptosis Regulators: Survival,PANoptosis: PANoptosis Regulators: Survival,PANoptosis,5,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS,OXPHOS,OXPHOS,377,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS:OXPHOS+TCA,OXPHOS:OXPHOS+TCA,OXPHOS,397,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS: Complex I-IV,OXPHOS: Complex I-IV,OXPHOS,174,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS: Complex I,OXPHOS: Complex I,OXPHOS,63,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS: Complex II,OXPHOS: Complex II,OXPHOS,10,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS: Complex III,OXPHOS: Complex III,OXPHOS,17,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS: Complex IV,OXPHOS: Complex IV,OXPHOS,40,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS: Complex V,OXPHOS: Complex V,OXPHOS,46,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS: mtDNA Complexes,OXPHOS: mtDNA Complexes,OXPHOS,12,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS: MT-DNA tRNA,OXPHOS: MT-DNA tRNA,OXPHOS,16,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS: MT-Ribosome,OXPHOS: MT-Ribosome,OXPHOS,102,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS: MT-Ribosome Subunits,OXPHOS: MT-Ribosome Subunits,OXPHOS,78,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS: MT-Ribosome Subunits: Small,OXPHOS: MT-Ribosome Subunits: Small,OXPHOS,29,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS: MT-Ribosome Subunits: Large,OXPHOS: MT-Ribosome Subunits: Large,OXPHOS,49,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS: MT-Ribosome: Biogenesis/Assembly,OXPHOS: MT-Ribosome: Biogenesis/Assembly,OXPHOS,24,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS: MT-Biogenesis ,OXPHOS: MT-Biogenesis,OXPHOS,39,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS: MT-Biogenesis: mtDNA replication,OXPHOS: MT-Biogenesis: mtDNA replication,OXPHOS,7,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS: MT-Biogenesis: mtDNA transcription,OXPHOS: MT-Biogenesis: mtDNA transcription,OXPHOS,15,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,OXPHOS: MT-Biogenesis: nDNA transcription,OXPHOS: MT-Biogenesis: nDNA transcription,OXPHOS,35,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism,Metabolism,Metabolism,168,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism: Non-oxidative Metabolism,Metabolism: Non-oxidative Metabolism,Metabolism,168,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism: Oxidative Metabolism,Metabolism: Oxidative Metabolism,Metabolism,195,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism: Glycolysis,Metabolism: Glycolysis,Metabolism,25,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism: TCA Cycle,Metabolism: TCA Cycle,Metabolism,24,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism: Fatty Acid Synthesis,Metabolism: Fatty Acid Synthesis,Metabolism,8,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism: Fatty Acid Oxidation,Metabolism: Fatty Acid Oxidation,Metabolism,16,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism: CoQ Synthesis,Metabolism: CoQ Synthesis,Metabolism,15,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism: ATP/NAD+ Carriers,Metabolism: ATP/NAD+ Carriers,Metabolism,10,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism: Additional Carriers,Metabolism: Additional Carriers,Metabolism,14,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism: Urea Cycle,Metabolism: Urea Cycle,Metabolism,6,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism: Gluconeogenesis,Metabolism: Gluconeogenesis,Metabolism,5,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism: NADPH Synthesis-pentose Phosphate Cycle,Metabolism: NADPH Synthesis-pentose Phosphate Cycle,Metabolism,8,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism: Nucleotide Synthesis,Metabolism: Nucleotide Synthesis,Metabolism,25,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism: Nucleotide Synthesis: Mitochondrial,Metabolism: Nucleotide Synthesis: Mitochondrial,Metabolism,8,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism: Nucleotide Synthesis: Nuclear,Metabolism: Nucleotide Synthesis: Nuclear,Metabolism,17,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism: Folate Single Carbon Metabolism,Metabolism: Folate Single Carbon Metabolism,Metabolism,13,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Metabolism: Peroxisome,Metabolism: Peroxisome,Metabolism,24,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Antioxidant Defenses,Antioxidant Defenses,Stress_Response,77,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Antioxidant Defenses: Glutathione Metabolism,Antioxidant Defenses: Glutathione Metabolism,Stress_Response,32,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Antioxidant Defenses: Transcription Factors,Antioxidant Defenses: Transcription Factors,Stress_Response,10,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Cytosolic Protein Import,Cytosolic Protein Import,Protein,36,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Cytosolic Protein Import: Tomm,Cytosolic Protein Import: Tomm,Protein,11,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Cytosolic Protein Import: Timm,Cytosolic Protein Import: Timm,Protein,15,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Cytosolic Protein Import: Pre-sequence Cleavage,Cytosolic Protein Import: Pre-sequence Cleavage,Protein,8,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Cytosolic Protein Import: Thioprotein Import,Cytosolic Protein Import: Thioprotein Import,Protein,3,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Global Translation,Global Translation,Protein,179,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Cyto-Ribosome,Cyto-Ribosome,Protein,106,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Cyto-Ribosome: Subunits,Cyto-Ribosome: Subunits,Protein,77,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Cyto-Ribosome: Subunits: 40S,Cyto-Ribosome: Subunits: 40S,Protein,31,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Cyto-Ribosome: Subunits: 60S,Cyto-Ribosome: Subunits: 60S,Protein,46,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Cyto-Ribosome: Biogenesis,Cyto-Ribosome: Biogenesis,Protein,33,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Cyto-Ribosome: Biogenesis: 40S,Cyto-Ribosome: Biogenesis: 40S,Protein,35,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Cyto-Ribosome: Biogenesis: 60S,Cyto-Ribosome: Biogenesis: 60S,Protein,27,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,HIF/mTOR/Glycolysis,HIF/mTOR/Glycolysis,Stress_Response,161,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,HIF,HIF,Stress_Response,104,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,HIF: HIF/glycolysis,HIF: HIF/glycolysis,Stress_Response,105,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,HIF: HIF Family,HIF: HIF Family,Stress_Response,4,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,HIF: HIF Regulators,HIF: HIF Regulators,Stress_Response,9,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,HIF: HIF1a Regulation of  Mitochondrial,HIF: HIF1a Regulation of Mitochondrial,Stress_Response,6,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,HIF: Selected HIF Target,HIF: Selected HIF Target,Stress_Response,86,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mTOR,mTOR,Stress_Response,34,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mTOR: mTOR Structural,mTOR: mTOR Structural,Stress_Response,23,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mTOR: mTOR Structural: mTORC1,mTOR: mTOR Structural: mTORC1,Stress_Response,19,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mTOR: mTOR Structural: mTORC2,mTOR: mTOR Structural: mTORC2,Stress_Response,4,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mTOR: mTOR Activator,mTOR: mTOR Activator,Stress_Response,11,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mTOR: mTOR Activator: Ampk,mTOR: mTOR Activator: Ampk,Stress_Response,3,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mTOR: mTOR Activator: Gsk3b,mTOR: mTOR Activator: Gsk3b,Stress_Response,4,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mTOR: mTOR Activator: Redd1,mTOR: mTOR Activator: Redd1,Stress_Response,1,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,mTOR: mTOR Activator: Akt,mTOR: mTOR Activator: Akt,Stress_Response,3,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Mitophagy,Mitophagy,Stress_Response,37,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Mitophagy: Mitochondrial Contact Sites,Mitophagy: Mitochondrial Contact Sites,Stress_Response,11,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Mitophagy: Mitochondrial Fusion-fission,Mitophagy: Mitochondrial Fusion-fission,Stress_Response,5,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,RAAS,RAAS,RAAS,80,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,RAAS: Agt Regulator Axis,RAAS: Agt Regulator Axis,RAAS,17,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,RAAS: Agt Regulator Axis: Agt Regulator Axis,RAAS: Agt Regulator Axis: Agt Regulator Axis,RAAS,12,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,RAAS: Agt Regulator Axis: NADPH Oxidase,RAAS: Agt Regulator Axis: NADPH Oxidase,RAAS,5,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,RAAS: Tissue Damage ,RAAS: Tissue Damage,RAAS,35,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,RAAS: Tissue Damage: PANoptosis ,RAAS: Tissue Damage: PANoptosis,RAAS,35,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,RAAS: Tissue Damage: Complement Activation / Fibrin Deposition ,RAAS: Tissue Damage: Complement Activation / Fibrin Deposition,RAAS,17,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,RAAS: Tissue Damage: Syndecans ,RAAS: Tissue Damage: Syndecans,RAAS,4,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,RAAS: Vascular Inflammation ,RAAS: Vascular Inflammation,RAAS,28,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,RAAS: Vascular Inflammation: Hyaluronan Accumulation,RAAS: Vascular Inflammation: Hyaluronan Accumulation,RAAS,6,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,RAAS: Vascular Inflammation: Bradykinin Production  ,RAAS: Vascular Inflammation: Bradykinin Production,RAAS,22,24_11.27_MT-SpaceBio_Pathways_Ms_Recent.gmt
+Mouse,Signaling pathways: Iron/Heme related Pathways: Ferroptosis,Ferroptosis,Iron,9,PD2_Mm.gmt
+Mouse,Signaling pathways: Iron/Heme related Pathways: Heme Metabolic process,Heme Metabolic process,Iron,32,PD2_Mm.gmt
+Mouse,Signaling pathways: Iron/Heme related Pathways: Intracellular Iron Homeostasis,Intracellular Iron Homeostasis,Iron,72,PD2_Mm.gmt
+Mouse,Signaling pathways: Iron/Heme related Pathways: Transferrin Receptor Complex ,Transferrin Receptor Complex,Iron,7,PD2_Mm.gmt
