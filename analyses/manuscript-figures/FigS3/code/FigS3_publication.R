@@ -1,0 +1,22 @@
+# Run from the project root, or set EXON20_ROOT to its absolute path.
+root <- normalizePath(Sys.getenv("EXON20_ROOT",unset=getwd()),mustWork=TRUE)
+source(file.path(root,"utils","01-supplementary-helpers.R"),local=TRUE)
+start_figure("FigS3")
+# S3 | MITRA statistical robustness and transcriptional coordination.
+replication_panel(read_input('Fig3B_replication_sensitivity_summary.csv','Fig3B'),'FigS3A_MITRA_replication_sensitivity')
+cor_panel(read_input('Fig3C_MT_CYTO_translation_correlations.csv','Fig3C'),'FigS3B_MT_CYTO_group_centering')
+# c: only exactly time-matched human drug-control contrasts, using existing whole-library BH.
+d <- fgsea_data(); meta <- comparison_meta()
+sel <- filter(meta,Species=='Human',Contrast_type=='Treatment_vs_control_matched')
+if(!nrow(sel)) stop('No time-matched human treatment-control comparisons.')
+z <- filter(d,Comparison%in%sel$Comparison,Pathway_label%in%CORE) %>% dplyr::select(Comparison,Pathway_label,NES,padj_module,padj_all_GMT,Matched_size) %>% right_join(expand_grid(Comparison=sel$Comparison,Pathway_label=CORE),by=c('Comparison','Pathway_label')) %>% left_join(dplyr::select(sel,Comparison,Model,Label),by='Comparison') %>% mutate(Contrast=paste(Model,Label,sep=' | '),Pathway=factor(unname(CORE_LABEL[Pathway_label]),levels=rev(unname(CORE_LABEL))),Mark=case_when(padj_all_GMT<.05~'**',padj_all_GMT<FDR~'*',TRUE~''))
+p <- ggplot(z,aes(Contrast,Pathway,fill=NES))+geom_tile(colour='grey90')+geom_text(aes(label=Mark),size=4)+nes_scale(z$NES)+base_theme+theme(axis.text.x=element_text(angle=60,hjust=1,size=9))+labs(x=NULL,y=NULL,caption='Whole-library BH q < 0.25 (*), q < 0.05 (**). Exactly time-matched controls only.')
+save_panel(p,'FigS3C_matched_controls_whole_library',z,10,5.5)
+write_result(z %>% group_by(Pathway_label) %>% summarise(Planned=n(),Available=sum(is.finite(NES)),Negative=sum(NES<0,na.rm=TRUE),Negative_q005=sum(NES<0&padj_all_GMT<.05,na.rm=TRUE),.groups='drop'),'FigS3C_summary')
+coverage_panel(read_input('Fig3B_module_selection_summary.csv','Fig3B'),'FigS3D_MITRA_gene_selection','Biology')
+z <- read_input('Fig3D_MITRA_timecourse_ALL_module_coverage.csv','Fig3D') %>% mutate(Model=model_label(Model))
+p <- ggplot(z,aes(Biology,Model,fill=Final_fraction))+geom_tile(colour='white')+geom_text(aes(label=paste0(Final_genes,'/',GMT_genes)),size=3.5)+scale_fill_gradient(low='white',high=TEAL,limits=c(0,1),labels=label_percent(),name='Coverage')+base_theme+theme(axis.text.x=element_text(angle=25,hjust=1))+labs(x=NULL,y=NULL,caption='Final nonoverlapping scoring genes / complete GMT membership.')
+save_panel(p,'FigS3E_signature_coverage',z,9,4.5)
+treatment_cor_panel(read_input('Fig3C_treatment_specific_correlations.csv','Fig3C'),'FigS3F_treatment_specific_translation')
+q_panel(read_input('Fig3B_gene_replicability_ALL.csv','Fig3B'),'FigS3G_MITRA_BY_BH','Q_replication_BY','Q_replication_BH','Gene')
+finish_figure()
